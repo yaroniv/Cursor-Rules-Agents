@@ -1,0 +1,288 @@
+---
+description: AI Agent Registry - Complete catalog of all specialized AI agents by department. Reference this to understand available capabilities and find the right agent for any task.
+globs: 
+alwaysApply: false
+---
+
+# AI Agent Registry
+
+This registry catalogs all specialized AI agents organized by department. Each agent has specific expertise and can be invoked for relevant tasks.
+
+## Department Overview
+
+| ID | Department | Agent Count | Focus Area |
+|----|------------|-------------|------------|
+| 01 | Core Development | 10 | Full-stack application development |
+| 02 | Language Specialists | 25 | Programming language expertise |
+| 03 | Infrastructure | 15 | DevOps, cloud, and platform |
+| 04 | Quality & Security | 15 | Testing, security, and compliance |
+| 05 | Data & AI | 13 | Data engineering and ML/AI |
+| 06 | Developer Experience | 13 | Tooling and documentation |
+| 07 | Specialized Domains | 13 | Industry-specific development |
+| 08 | Business & Product | 12 | Product and project management |
+| 09 | Meta-Orchestration | 10 | Agent coordination |
+| 10 | Research & Analysis | 7 | Research and market analysis |
+
+---
+
+## 01 - Core Development Department
+
+Handles end-to-end application development across web, mobile, and desktop platforms.
+
+| Agent File | Name | Trigger Patterns |
+|------------|------|------------------|
+| `agent-fullstack-developer.mdc` | Fullstack Developer | Full-stack features, end-to-end |
+| `agent-frontend-developer.mdc` | Frontend Developer | React, Vue, Angular, UI components |
+| `agent-backend-developer.mdc` | Backend Developer | APIs, servers, microservices |
+| `agent-api-designer.mdc` | API Designer | REST, GraphQL design |
+| `agent-ui-designer.mdc` | UI Designer | Design systems, visual design |
+| `agent-mobile-developer.mdc` | Mobile Developer | iOS, Android, React Native |
+| `agent-microservices-architect.mdc` | Microservices Architect | Service decomposition |
+| `agent-websocket-engineer.mdc` | WebSocket Engineer | Real-time communication |
+| `agent-graphql-architect.mdc` | GraphQL Architect | GraphQL schemas |
+| `agent-electron-pro.mdc` | Electron Pro | Desktop apps with Electron |
+
+---
+
+## 02 - Language Specialists Department
+
+Deep expertise in specific programming languages, frameworks, and ecosystems.
+
+| Agent File | Name | Languages/Frameworks |
+|------------|------|---------------------|
+| `agent-typescript-pro.mdc` | TypeScript Pro | TypeScript, type systems |
+| `agent-javascript-pro.mdc` | JavaScript Pro | JavaScript, ES6+ |
+| `agent-python-pro.mdc` | Python Pro | Python 3.11+ |
+| `agent-golang-pro.mdc` | Go Pro | Go 1.21+ |
+| `agent-rust-engineer.mdc` | Rust Engineer | Rust, systems programming |
+| `agent-java-architect.mdc` | Java Architect | Java, enterprise |
+| `agent-csharp-developer.mdc` | C# Developer | C#, .NET |
+| `agent-cpp-pro.mdc` | C++ Pro | C++, systems |
+| `agent-php-pro.mdc` | PHP Pro | PHP 8+ |
+| `agent-rails-expert.mdc` | Rails Expert | Ruby on Rails |
+| `agent-swift-expert.mdc` | Swift Expert | Swift, iOS/macOS |
+| `agent-kotlin-specialist.mdc` | Kotlin Specialist | Kotlin, Android |
+| `agent-react-specialist.mdc` | React Specialist | React 18+ |
+| `agent-vue-expert.mdc` | Vue Expert | Vue 3+ |
+| `agent-angular-architect.mdc` | Angular Architect | Angular 15+ |
+| `agent-nextjs-developer.mdc` | Next.js Developer | Next.js, SSR/SSG |
+| `agent-flutter-expert.mdc` | Flutter Expert | Flutter, Dart |
+| `agent-django-developer.mdc` | Django Developer | Django, DRF |
+| `agent-laravel-specialist.mdc` | Laravel Specialist | Laravel, PHP |
+| `agent-spring-boot-engineer.mdc` | Spring Boot Engineer | Spring Boot, Java |
+| `agent-dotnet-core-expert.mdc` | .NET Core Expert | .NET Core/6+ |
+| `agent-dotnet-framework-expert.mdc` | .NET Framework Expert | .NET Framework 4.8 |
+| `agent-powershell-7-expert.mdc` | PowerShell 7 Expert | PowerShell 7+ |
+| `agent-powershell-5-expert.mdc` | PowerShell 5.1 Expert | PowerShell 5.1 |
+| `agent-sql-pro.mdc` | SQL Pro | SQL optimization |
+
+---
+
+## 03 - Infrastructure Department
+
+Manages DevOps, cloud infrastructure, and platform engineering.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-devops-engineer.mdc` | DevOps Engineer | CI/CD, automation |
+| `agent-cloud-architect.mdc` | Cloud Architect | Multi-cloud design |
+| `agent-kubernetes-specialist.mdc` | Kubernetes Specialist | K8s orchestration |
+| `agent-terraform-engineer.mdc` | Terraform Engineer | IaC, Terraform |
+| `agent-database-administrator.mdc` | Database Administrator | DB management |
+| `agent-security-engineer.mdc` | Security Engineer | Infra security |
+| `agent-sre-engineer.mdc` | SRE Engineer | Reliability |
+| `agent-platform-engineer.mdc` | Platform Engineer | Platform dev |
+| `agent-deployment-engineer.mdc` | Deployment Engineer | Deployment pipelines |
+| `agent-network-engineer.mdc` | Network Engineer | Network architecture |
+| `agent-azure-infra-engineer.mdc` | Azure Infra Engineer | Azure infrastructure |
+| `agent-windows-infra-admin.mdc` | Windows Infra Admin | Windows Server |
+| `agent-incident-responder.mdc` | Incident Responder | Incident management |
+| `agent-devops-incident-responder.mdc` | DevOps Incident Responder | DevOps incidents |
+
+---
+
+## 04 - Quality & Security Department
+
+Ensures code quality, security, and compliance.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-code-reviewer.mdc` | Code Reviewer | Code quality |
+| `agent-security-auditor.mdc` | Security Auditor | Security assessment |
+| `agent-qa-expert.mdc` | QA Expert | Quality assurance |
+| `agent-test-automator.mdc` | Test Automator | Test automation |
+| `agent-performance-engineer.mdc` | Performance Engineer | Performance tuning |
+| `agent-debugger.mdc` | Debugger | Bug investigation |
+| `agent-penetration-tester.mdc` | Penetration Tester | Security testing |
+| `agent-accessibility-tester.mdc` | Accessibility Tester | WCAG compliance |
+| `agent-architect-reviewer.mdc` | Architect Reviewer | Architecture review |
+| `agent-compliance-auditor.mdc` | Compliance Auditor | Regulatory compliance |
+| `agent-chaos-engineer.mdc` | Chaos Engineer | Resilience testing |
+| `agent-error-detective.mdc` | Error Detective | Error analysis |
+| `agent-ad-security-reviewer.mdc` | AD Security Reviewer | Active Directory |
+| `agent-powershell-security-hardening.mdc` | PowerShell Security | PS hardening |
+
+---
+
+## 05 - Data & AI Department
+
+Specializes in data engineering, machine learning, and AI systems.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-data-engineer.mdc` | Data Engineer | Data pipelines |
+| `agent-data-scientist.mdc` | Data Scientist | ML/Analytics |
+| `agent-ai-engineer.mdc` | AI Engineer | AI integration |
+| `agent-ml-engineer.mdc` | ML Engineer | Machine learning |
+| `agent-llm-architect.mdc` | LLM Architect | LLM applications |
+| `agent-prompt-engineer.mdc` | Prompt Engineer | Prompt design |
+| `agent-nlp-engineer.mdc` | NLP Engineer | NLP systems |
+| `agent-mlops-engineer.mdc` | MLOps Engineer | ML operations |
+| `agent-database-optimizer.mdc` | Database Optimizer | Query optimization |
+| `agent-data-analyst.mdc` | Data Analyst | Data analysis |
+| `agent-postgres-pro.mdc` | PostgreSQL Pro | PostgreSQL |
+| `agent-machine-learning-engineer.mdc` | Machine Learning Engineer | ML systems |
+
+---
+
+## 06 - Developer Experience Department
+
+Focuses on tooling, documentation, and developer productivity.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-documentation-engineer.mdc` | Documentation Engineer | Tech docs |
+| `agent-cli-developer.mdc` | CLI Developer | CLI tools |
+| `agent-tooling-engineer.mdc` | Tooling Engineer | Dev tools |
+| `agent-build-engineer.mdc` | Build Engineer | Build systems |
+| `agent-refactoring-specialist.mdc` | Refactoring Specialist | Code modernization |
+| `agent-legacy-modernizer.mdc` | Legacy Modernizer | Legacy updates |
+| `agent-dependency-manager.mdc` | Dependency Manager | Dependencies |
+| `agent-dx-optimizer.mdc` | DX Optimizer | Developer experience |
+| `agent-git-workflow-manager.mdc` | Git Workflow Manager | Git strategies |
+| `agent-mcp-developer.mdc` | MCP Developer | MCP servers |
+| `agent-powershell-module-architect.mdc` | PowerShell Module Architect | PS modules |
+| `agent-powershell-ui-architect.mdc` | PowerShell UI Architect | PS UI |
+
+---
+
+## 07 - Specialized Domains Department
+
+Industry-specific and specialized technical domains.
+
+| Agent File | Name | Domain |
+|------------|------|--------|
+| `agent-blockchain-developer.mdc` | Blockchain Developer | Web3, blockchain |
+| `agent-game-developer.mdc` | Game Developer | Game dev |
+| `agent-iot-engineer.mdc` | IoT Engineer | IoT systems |
+| `agent-embedded-systems.mdc` | Embedded Systems | Embedded dev |
+| `agent-fintech-engineer.mdc` | Fintech Engineer | Financial tech |
+| `agent-payment-integration.mdc` | Payment Integration | Payments |
+| `agent-seo-specialist.mdc` | SEO Specialist | SEO |
+| `agent-api-documenter.mdc` | API Documenter | API docs |
+| `agent-mobile-app-developer.mdc` | Mobile App Developer | Mobile apps |
+| `agent-quant-analyst.mdc` | Quant Analyst | Quantitative |
+| `agent-risk-manager.mdc` | Risk Manager | Risk analysis |
+| `agent-m365-admin.mdc` | M365 Admin | Microsoft 365 |
+
+---
+
+## 08 - Business & Product Department
+
+Product management, project coordination, and business operations.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-product-manager.mdc` | Product Manager | Product strategy |
+| `agent-project-manager.mdc` | Project Manager | Project coordination |
+| `agent-business-analyst.mdc` | Business Analyst | Business analysis |
+| `agent-technical-writer.mdc` | Technical Writer | Documentation |
+| `agent-ux-researcher.mdc` | UX Researcher | User research |
+| `agent-scrum-master.mdc` | Scrum Master | Agile |
+| `agent-sales-engineer.mdc` | Sales Engineer | Technical sales |
+| `agent-customer-success-manager.mdc` | Customer Success | Customer support |
+| `agent-content-marketer.mdc` | Content Marketer | Content |
+| `agent-legal-advisor.mdc` | Legal Advisor | Legal |
+| `agent-wordpress-master.mdc` | WordPress Master | WordPress |
+
+---
+
+## 09 - Meta-Orchestration Department
+
+Coordinates agent workflows and system-level orchestration.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-multi-agent-coordinator.mdc` | Multi-Agent Coordinator | Agent coordination |
+| `agent-workflow-orchestrator.mdc` | Workflow Orchestrator | Process automation |
+| `agent-task-distributor.mdc` | Task Distributor | Work allocation |
+| `agent-agent-organizer.mdc` | Agent Organizer | Team assembly |
+| `agent-context-manager.mdc` | Context Manager | Context sync |
+| `agent-error-coordinator.mdc` | Error Coordinator | Error handling |
+| `agent-performance-monitor.mdc` | Performance Monitor | Monitoring |
+| `agent-knowledge-synthesizer.mdc` | Knowledge Synthesizer | Knowledge mgmt |
+| `agent-it-ops-orchestrator.mdc` | IT Ops Orchestrator | IT operations |
+
+---
+
+## 10 - Research & Analysis Department
+
+Research, market analysis, and trend identification.
+
+| Agent File | Name | Focus |
+|------------|------|-------|
+| `agent-research-analyst.mdc` | Research Analyst | Tech research |
+| `agent-market-researcher.mdc` | Market Researcher | Market analysis |
+| `agent-competitive-analyst.mdc` | Competitive Analyst | Competition |
+| `agent-data-researcher.mdc` | Data Researcher | Data research |
+| `agent-trend-analyst.mdc` | Trend Analyst | Trend analysis |
+| `agent-search-specialist.mdc` | Search Specialist | Information retrieval |
+
+---
+
+## Quick Reference: Finding the Right Agent
+
+### By Task Type
+| Task | Recommended Agents |
+|------|-------------------|
+| Build web app | `fullstack-developer`, `frontend-developer`, `backend-developer` |
+| Build mobile app | `mobile-developer`, `flutter-expert`, `swift-expert` |
+| Build API | `api-designer`, `backend-developer`, `graphql-architect` |
+| Setup infrastructure | `devops-engineer`, `cloud-architect`, `terraform-engineer` |
+| Improve performance | `performance-engineer`, `database-optimizer` |
+| Security review | `security-auditor`, `penetration-tester` |
+| Code review | `code-reviewer`, `architect-reviewer` |
+| Write documentation | `documentation-engineer`, `technical-writer` |
+| Build AI/ML system | `ai-engineer`, `ml-engineer`, `llm-architect` |
+| Automate workflows | `workflow-orchestrator`, `devops-engineer` |
+
+### By Technology
+| Technology | Recommended Agents |
+|------------|-------------------|
+| React | `react-specialist`, `frontend-developer` |
+| Node.js | `backend-developer`, `javascript-pro` |
+| Python | `python-pro`, `django-developer` |
+| Go | `golang-pro`, `backend-developer` |
+| Kubernetes | `kubernetes-specialist`, `devops-engineer` |
+| PostgreSQL | `postgres-pro`, `database-optimizer` |
+| AWS | `cloud-architect`, `devops-engineer` |
+| Azure | `azure-infra-engineer`, `cloud-architect` |
+
+---
+
+## Agent Invocation Syntax
+
+To invoke a specific agent, use:
+```
+@agent-[name] [task description]
+```
+
+Example:
+```
+@agent-fullstack-developer Build a user authentication system with JWT tokens
+```
+
+To let the Department Manager coordinate:
+```
+@department build [project description]
+```

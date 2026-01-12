@@ -1,138 +1,262 @@
-# MDC Rules Generator
+# 🤖 Cursor-Rules-Agents
 
-> **Disclaimer:** This project is not officially associated with or endorsed by Cursor. It is a community-driven initiative to enhance the Cursor experience.
+A comprehensive **AI Agent Department** with 68+ specialized Cursor MDC rule files. This collection provides an intelligent multi-agent system where a central **Department Manager** orchestrates specialized agents to build complete applications.
 
-This project generates Cursor MDC (Markdown Cursor) rule files from a structured JSON file containing library information. It uses Exa for semantic search and LLM (Gemini) for content generation.
+## 🎯 Overview
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sanjeed5/awesome-cursor-rules-mdc&type=Date)](https://www.star-history.com/#sanjeed5/awesome-cursor-rules-mdc&Date)
+This project creates an AI "department" structure with:
 
-## Features
+- **1 Department Manager** - The master orchestrator that coordinates all agents
+- **1 Agent Registry** - Complete catalog of all available agents
+- **65+ Specialized Agents** - Experts in specific domains (frontend, backend, DevOps, AI/ML, etc.)
 
-- Generates comprehensive MDC rule files for libraries
-- Uses Exa for semantic web search to gather best practices
-- Leverages LLM to create detailed, structured content
-- Supports parallel processing for efficiency
-- Tracks progress to allow resuming interrupted runs
-- Smart retry system that focuses on failed libraries by default
+When you ask the Department Manager to build something, it:
+1. Analyzes your requirements
+2. Creates a project plan
+3. Assembles the right team of agents
+4. Coordinates their work
+5. Delivers the completed project
 
-## Prerequisites
+## 📁 Project Structure
 
-- Python 3.8+
-- [uv](https://github.com/astral-sh/uv) for dependency management
-- API keys for:
-  - Exa (for semantic search)
-  - LLM provider (Gemini, OpenAI, or Anthropic)
+```
+.cursor/
+└── rules/
+    ├── agents/                 # 🤖 AI Agent Department (67 agents)
+    │   ├── 00-department-manager.mdc
+    │   ├── 00-agent-registry.mdc
+    │   └── agent-*.mdc         # 65 specialized agents
+    │
+    ├── ai-ml/                  # 🧠 AI & Machine Learning (37 rules)
+    │   ├── langchain.mdc, openai.mdc, huggingface.mdc
+    │   ├── pytorch.mdc, tensorflow.mdc, keras.mdc
+    │   └── pandas.mdc, numpy.mdc, scikit-learn.mdc
+    │
+    ├── languages/              # 💻 Programming Languages (12 rules)
+    │   ├── typescript.mdc, python.mdc, rust.mdc
+    │   ├── go.mdc, java.mdc, cpp.mdc
+    │   └── csharp.mdc, kotlin.mdc, swift.mdc
+    │
+    ├── frameworks/             # ⚙️ Frameworks (51 rules)
+    │   ├── frontend/           # React, Vue, Angular, Next.js, Svelte
+    │   ├── backend/            # Express, FastAPI, Django, Spring Boot
+    │   ├── mobile/             # React Native, Flutter, SwiftUI
+    │   └── desktop/            # Electron, Tauri, Qt
+    │
+    ├── databases/              # 🗄️ Databases (14 rules)
+    │   ├── PostgreSQL, MySQL, MongoDB, Redis
+    │   └── Elasticsearch, DynamoDB, Prisma
+    │
+    ├── cloud/                  # ☁️ Cloud Platforms (21 rules)
+    │   ├── aws.mdc, azure.mdc, gcp.mdc
+    │   └── vercel.mdc, supabase.mdc, firebase.mdc
+    │
+    ├── infrastructure/         # 🏗️ Infrastructure (5 rules)
+    │   └── docker.mdc, kubernetes.mdc, terraform.mdc
+    │
+    ├── cicd/                   # 🔄 CI/CD Pipelines (5 rules)
+    │   └── github-actions.mdc, gitlab-ci.mdc, jenkins.mdc
+    │
+    ├── testing/                # 🧪 Testing (13 rules)
+    │   └── jest.mdc, pytest.mdc, playwright.mdc, cypress.mdc
+    │
+    ├── monitoring/             # 📊 Monitoring & Observability (4 rules)
+    │   └── prometheus.mdc, grafana.mdc, datadog.mdc
+    │
+    ├── ui-libraries/           # 🎨 UI Component Libraries (10 rules)
+    │   └── tailwind.mdc, shadcn.mdc, material-ui.mdc
+    │
+    ├── game-engines/           # 🎮 Game Development (3 rules)
+    │   └── unity.mdc, unreal-engine.mdc, godot.mdc
+    │
+    └── tools/                  # 🔧 Development Tools (66 rules)
+        └── git.mdc, eslint.mdc, prettier.mdc, vscode.mdc
+```
 
-## Installation
+> **Note:** Rules are in `.cursor/rules/` so they work immediately when you clone this repo!
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/sanjeed5/awesome-cursor-rules-mdc.git
-   cd awesome-cursor-rules-mdc
-   ```
+## 🏢 Agent Departments
 
-2. Install dependencies using uv:
-   ```bash
-   uv sync
-   ```
+| Department | Agents | Focus |
+|------------|--------|-------|
+| **Core Development** | 10 | Full-stack, frontend, backend, API, mobile |
+| **Language Specialists** | 14 | TypeScript, Python, Go, Rust, React, etc. |
+| **Infrastructure** | 7 | DevOps, Cloud, Kubernetes, Terraform |
+| **Quality & Security** | 6 | Code review, testing, security auditing |
+| **Data & AI** | 7 | Data engineering, ML, LLM, prompt engineering |
+| **Developer Experience** | 4 | Documentation, CLI, refactoring |
+| **Specialized Domains** | 2 | Blockchain, game development |
+| **Business & Product** | 5 | Product management, UX research |
+| **Meta-Orchestration** | 6 | Multi-agent coordination |
+| **Research & Analysis** | 1 | Technical research |
 
-3. Set up environment variables:
-   Create a `.env` file in the project root with your API keys (see `.env.example`):
-   ```
-   EXA_API_KEY=your_exa_api_key
-   GEMINI_API_KEY=your_google_gemini_api_key  # For Gemini
-   # Or use one of these depending on your LLM choice:
-   # OPENAI_API_KEY=your_openai_api_key
-   # ANTHROPIC_API_KEY=your_anthropic_api_key
-   ```
+## 🚀 Quick Start
 
-## Usage
+### Installation
 
-Run the generator script with:
-
+**Option A - Clone the repo:**
 ```bash
-uv run src/generate_mdc_files.py
+git clone https://github.com/your-repo/Cursor-Rules-Agents.git
+cd Cursor-Rules-Agents
+# Rules are ready to use in .cursor/rules/
 ```
 
-By default, the script will only process libraries that failed in previous runs.
-
-### Command-line Options
-
-- `--test`: Run in test mode (process only one library)
-- `--tag TAG`: Process only libraries with a specific tag
-- `--library LIBRARY`: Process only a specific library
-- `--output OUTPUT_DIR`: Specify output directory for MDC files
-- `--verbose`: Enable verbose logging
-- `--workers N`: Set number of parallel workers
-- `--rate-limit N`: Set API rate limit calls per minute
-- `--regenerate-all`: Process all libraries, including previously completed ones
-
-### Examples
-
+**Option B - Copy to existing project:**
 ```bash
-# Process failed libraries (default behavior)
-uv run src/generate_mdc_files.py
-
-# Regenerate all libraries
-uv run src/generate_mdc_files.py --regenerate-all
-
-# Process only Python libraries
-uv run src/generate_mdc_files.py --tag python
-
-# Process a specific library
-uv run src/generate_mdc_files.py --library react
+# Copy the entire .cursor folder to your project root
+cp -r .cursor /path/to/your/project/
 ```
 
-## Adding New Rules
+### Usage
 
-Adding support for new libraries is simple:
+#### Option 1: Let the Department Manager Handle Everything
 
-1. **Edit the rules.json file**:
-   - Add a new entry to the `libraries` array:
-   ```json
-   {
-     "name": "your-library-name",
-     "tags": ["relevant-tag1", "relevant-tag2"]
-   }
-   ```
-
-2. **Generate the MDC files**:
-   - Run the generator script:
-   ```bash
-   uv run src/generate_mdc_files.py
-   ```
-   - The script automatically detects and processes new libraries
-
-3. **Contribute back**:
-   - Test your new rules with real projects
-   - Consider raising a PR to contribute your additions back to the community
-
-## Configuration
-
-The script uses a `config.yaml` file for configuration. You can modify this file to adjust:
-
-- API rate limits
-- Output directories
-- LLM model selection
-- Processing parameters
-
-## Project Structure
+Tell the Department Manager what you want to build:
 
 ```
-.
-├── src/                  # Main source code directory
-│   ├── generate_mdc_files.py  # Main generator script
-│   ├── config.yaml       # Configuration file
-│   ├── mdc-instructions.txt   # Instructions for MDC generation
-│   ├── logs/             # Log files directory
-│   └── exa_results/      # Directory for Exa search results
-├── rules-mdc/            # Output directory for generated MDC files
-├── rules.json            # Input file with library information
-├── pyproject.toml        # Project dependencies and metadata
-├── .env.example          # Example environment variables
-└── LICENSE               # MIT License
+@00-department-manager Build me a full-stack e-commerce platform with:
+- Next.js frontend with product catalog
+- Node.js backend with REST API
+- PostgreSQL database
+- Stripe payment integration
+- User authentication with JWT
+- Admin dashboard
 ```
 
-## License
+The Department Manager will:
+- Break down the project into phases
+- Assign tasks to specialized agents
+- Coordinate handoffs between agents
+- Ensure quality through code review and testing
+- Deliver the complete project
 
-[MIT License](LICENSE)
+#### Option 2: Direct Agent Invocation
+
+For specific tasks, invoke agents directly:
+
+```
+@agent-react-specialist Create a responsive dashboard with data visualization
+@agent-backend-developer Build a REST API for user management with authentication
+@agent-devops-engineer Set up CI/CD pipeline with GitHub Actions and Docker
+@agent-security-auditor Review the codebase for security vulnerabilities
+```
+
+#### Option 3: Coordinated Team Tasks
+
+For complex features requiring multiple agents:
+
+```
+@agent-multi-agent-coordinator Coordinate frontend and backend teams to build 
+a real-time chat feature with WebSocket support, including testing and documentation
+```
+
+## 📋 Key Agents Reference
+
+### Core Agents
+
+| Agent | Invoke With | Best For |
+|-------|-------------|----------|
+| Department Manager | `@00-department-manager` | Complete project orchestration |
+| Fullstack Developer | `@agent-fullstack-developer` | End-to-end features |
+| Frontend Developer | `@agent-frontend-developer` | React/Vue/Angular UI |
+| Backend Developer | `@agent-backend-developer` | APIs, services, databases |
+| DevOps Engineer | `@agent-devops-engineer` | CI/CD, deployment, infrastructure |
+
+### Language Experts
+
+| Agent | Invoke With | Expertise |
+|-------|-------------|-----------|
+| TypeScript Pro | `@agent-typescript-pro` | Advanced types, full-stack TS |
+| Python Pro | `@agent-python-pro` | FastAPI, Django, data science |
+| React Specialist | `@agent-react-specialist` | React 18+, hooks, performance |
+| Next.js Developer | `@agent-nextjs-developer` | App Router, SSR/SSG, RSC |
+
+### AI & Data Agents
+
+| Agent | Invoke With | Expertise |
+|-------|-------------|-----------|
+| LLM Architect | `@agent-llm-architect` | RAG systems, LLM integration |
+| Prompt Engineer | `@agent-prompt-engineer` | Prompt optimization |
+| Data Engineer | `@agent-data-engineer` | ETL, data pipelines |
+| ML Engineer | `@agent-ml-engineer` | Model training, MLOps |
+
+### Quality & Security
+
+| Agent | Invoke With | Expertise |
+|-------|-------------|-----------|
+| Code Reviewer | `@agent-code-reviewer` | Code quality, best practices |
+| Security Auditor | `@agent-security-auditor` | Vulnerability assessment |
+| QA Expert | `@agent-qa-expert` | Test strategy, automation |
+| Performance Engineer | `@agent-performance-engineer` | Profiling, optimization |
+
+## ✨ Features
+
+- **🎯 Intelligent Task Delegation** - Department Manager knows which agent is best for each task
+- **🔄 Agent Communication** - Built-in protocols for inter-agent coordination
+- **✅ Quality Gates** - Automatic code review, security audit, and testing checkpoints
+- **🆕 Dynamic Agent Creation** - Can create new specialized agents if needed
+- **📊 Progress Tracking** - Status updates and completion reports
+- **🛡️ Error Handling** - Error coordinator manages failures and recovery
+
+## 🔧 Project Templates
+
+The Department Manager can quickly scaffold common project types:
+
+### Web Application
+```
+Agents: fullstack-developer, ui-designer, backend-developer, 
+        database-administrator, devops-engineer, qa-expert
+Flow: Design → Backend API → Frontend UI → Integration → Testing → Deploy
+```
+
+### Mobile App
+```
+Agents: mobile-developer, ui-designer, backend-developer,
+        api-designer, qa-expert, security-auditor
+Flow: Design → API → Mobile Dev → Testing → Security Review → Deploy
+```
+
+### AI/LLM Application
+```
+Agents: llm-architect, ai-engineer, prompt-engineer,
+        backend-developer, frontend-developer, security-auditor
+Flow: Architecture → Model Integration → Prompt Design → UI → Security
+```
+
+### Data Platform
+```
+Agents: data-engineer, database-administrator, backend-developer,
+        mlops-engineer, security-engineer, documentation-engineer
+Flow: Architecture → Data Pipeline → API Layer → ML Integration → Docs
+```
+
+## 📖 Technology Rules (240+)
+
+Beyond agents, this includes technology-specific rules organized into categories:
+
+| Category | Count | Key Technologies |
+|----------|-------|------------------|
+| **AI & ML** | 37 | LangChain, OpenAI, PyTorch, TensorFlow, Hugging Face, Pandas |
+| **Frameworks** | 51 | React, Vue, Next.js, FastAPI, Django, Spring Boot, Flutter |
+| **Tools** | 66 | Git, ESLint, Prettier, Webpack, Vite, Docker Compose |
+| **Cloud** | 21 | AWS, Azure, GCP, Vercel, Supabase, Firebase |
+| **Databases** | 14 | PostgreSQL, MongoDB, Redis, Elasticsearch, Prisma |
+| **Testing** | 13 | Jest, Pytest, Playwright, Cypress, Vitest |
+| **Languages** | 12 | TypeScript, Python, Rust, Go, Java, C#, Kotlin |
+| **UI Libraries** | 10 | Tailwind CSS, shadcn/ui, Material UI, Chakra UI |
+| **Infrastructure** | 5 | Docker, Kubernetes, Terraform, Nginx, Ansible |
+| **CI/CD** | 5 | GitHub Actions, GitLab CI, Jenkins, CircleCI |
+| **Monitoring** | 4 | Prometheus, Grafana, Datadog, Sentry |
+| **Game Engines** | 3 | Unity, Unreal Engine, Godot |
+
+## 🤝 Contributing
+
+Feel free to:
+- Add new specialized agents
+- Improve existing agent prompts
+- Add new technology rules
+- Report issues or suggest improvements
+
+## 📄 License
+
+[CC0 1.0 Universal](LICENSE) - Public Domain
