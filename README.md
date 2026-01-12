@@ -1,6 +1,6 @@
 # 🤖 Cursor-Rules-Agents
 
-A comprehensive **AI Agent Department** with 68+ specialized Cursor MDC rule files. This collection provides an intelligent multi-agent system where a central **Department Manager** orchestrates specialized agents to build complete applications.
+A comprehensive **AI Agent Department** with 80+ specialized Cursor MDC rule files. This collection provides an intelligent multi-agent system where a central **Department Manager** orchestrates specialized agents to build complete applications.
 
 ## 🎯 Overview
 
@@ -8,7 +8,7 @@ This project creates an AI "department" structure with:
 
 - **1 Department Manager** - The master orchestrator that coordinates all agents
 - **1 Agent Registry** - Complete catalog of all available agents
-- **65+ Specialized Agents** - Experts in specific domains (frontend, backend, DevOps, AI/ML, etc.)
+- **80+ Specialized Agents** - Experts in specific domains (frontend, backend, DevOps, AI/ML, etc.)
 
 When you ask the Department Manager to build something, it:
 1. Analyzes your requirements
@@ -22,10 +22,10 @@ When you ask the Department Manager to build something, it:
 ```
 .cursor/
 └── rules/
-    ├── agents/                 # 🤖 AI Agent Department (67 agents)
+    ├── agents/                 # 🤖 AI Agent Department (80+ agents)
     │   ├── 00-department-manager.mdc
     │   ├── 00-agent-registry.mdc
-    │   └── agent-*.mdc         # 65 specialized agents
+    │   └── agent-*.mdc         # 80+ specialized agents
     │
     ├── ai-ml/                  # 🧠 AI & Machine Learning (37 rules)
     │   ├── langchain.mdc, openai.mdc, huggingface.mdc
@@ -80,15 +80,42 @@ When you ask the Department Manager to build something, it:
 | Department | Agents | Focus |
 |------------|--------|-------|
 | **Core Development** | 10 | Full-stack, frontend, backend, API, mobile |
-| **Language Specialists** | 14 | TypeScript, Python, Go, Rust, React, etc. |
-| **Infrastructure** | 7 | DevOps, Cloud, Kubernetes, Terraform |
-| **Quality & Security** | 6 | Code review, testing, security auditing |
-| **Data & AI** | 7 | Data engineering, ML, LLM, prompt engineering |
-| **Developer Experience** | 4 | Documentation, CLI, refactoring |
-| **Specialized Domains** | 2 | Blockchain, game development |
-| **Business & Product** | 5 | Product management, UX research |
-| **Meta-Orchestration** | 6 | Multi-agent coordination |
-| **Research & Analysis** | 1 | Technical research |
+| **Language Specialists** | 25 | TypeScript, Python, Go, Rust, React, etc. |
+| **Infrastructure** | 15 | DevOps, Cloud, Kubernetes, Terraform |
+| **Quality & Security** | 15 | Code review, testing, security auditing |
+| **Data & AI** | 21 | Data engineering, ML, LLM, AI platforms |
+| **Developer Experience** | 14 | Documentation, CLI, refactoring, Cursor rules |
+| **Specialized Domains** | 13 | Blockchain, game development, fintech |
+| **Business & Product** | 12 | Product management, UX research |
+| **Meta-Orchestration** | 15 | Multi-agent coordination, monitoring |
+| **Research & Analysis** | 7 | Technical research |
+
+## 🆕 New AI Platform Specialists
+
+| Agent | Focus | Invoke With |
+|-------|-------|-------------|
+| **MCP Developer** | Model Context Protocol servers | `@agent-mcp-developer` |
+| **Bedrock Specialist** | AWS Bedrock, foundation models | `@agent-bedrock-specialist` |
+| **OpenAI Specialist** | GPT, Assistants API, function calling | `@agent-openai-specialist` |
+| **Anthropic Specialist** | Claude API, tool use, system prompts | `@agent-anthropic-specialist` |
+| **Azure AI Specialist** | Azure OpenAI, Cognitive Services | `@agent-azure-ai-specialist` |
+| **Gemini Specialist** | Google Gemini, Vertex AI | `@agent-gemini-specialist` |
+| **Local LLM Specialist** | Ollama, llama.cpp, vLLM | `@agent-local-llm-specialist` |
+| **RAG Architect** | RAG pipelines, vector databases | `@agent-rag-architect` |
+
+## 🔄 Parallel Execution & Collaboration
+
+New agents for coordinated multi-agent workflows:
+
+| Agent | Focus | Invoke With |
+|-------|-------|-------------|
+| **Progress Reporter** | Runtime updates, status reports | `@agent-progress-reporter` |
+| **Parallel Executor** | Concurrent task execution | `@agent-parallel-executor` |
+| **Collaboration Manager** | Multi-agent teamwork | `@agent-collaboration-manager` |
+| **Runtime Monitor** | Real-time observability | `@agent-runtime-monitor` |
+| **Agent Supervisor** | Agent quality control | `@agent-agent-supervisor` |
+| **Codebase Navigator** | Codebase exploration | `@agent-codebase-navigator` |
+| **Cursor Rules Expert** | .cursorrules optimization | `@agent-cursor-rules-expert` |
 
 ## 🚀 Quick Start
 
@@ -96,7 +123,7 @@ When you ask the Department Manager to build something, it:
 
 **Option A - Clone the repo:**
 ```bash
-git clone https://github.com/your-repo/Cursor-Rules-Agents.git
+git clone https://github.com/YaronN_fnx/Cursor-Rules-Agents.git
 cd Cursor-Rules-Agents
 # Rules are ready to use in .cursor/rules/
 ```
@@ -141,13 +168,26 @@ For specific tasks, invoke agents directly:
 @agent-security-auditor Review the codebase for security vulnerabilities
 ```
 
-#### Option 3: Coordinated Team Tasks
+#### Option 3: Coordinated Team Tasks with Progress Reporting
 
-For complex features requiring multiple agents:
+For complex features requiring multiple agents with real-time updates:
 
 ```
 @agent-multi-agent-coordinator Coordinate frontend and backend teams to build 
 a real-time chat feature with WebSocket support, including testing and documentation
+
+@agent-progress-reporter Track and report progress at each milestone
+```
+
+#### Option 4: AI Platform Integration
+
+For AI-powered features:
+
+```
+@agent-bedrock-specialist Integrate AWS Bedrock for intelligent search
+@agent-openai-specialist Build a GPT-powered chatbot with function calling
+@agent-rag-architect Design a RAG pipeline with Pinecone and LangChain
+@agent-mcp-developer Create an MCP server for custom tool integration
 ```
 
 ## 📋 Key Agents Reference
@@ -179,6 +219,9 @@ a real-time chat feature with WebSocket support, including testing and documenta
 | Prompt Engineer | `@agent-prompt-engineer` | Prompt optimization |
 | Data Engineer | `@agent-data-engineer` | ETL, data pipelines |
 | ML Engineer | `@agent-ml-engineer` | Model training, MLOps |
+| Bedrock Specialist | `@agent-bedrock-specialist` | AWS Bedrock, foundation models |
+| OpenAI Specialist | `@agent-openai-specialist` | GPT API, function calling |
+| RAG Architect | `@agent-rag-architect` | RAG pipelines, embeddings |
 
 ### Quality & Security
 
@@ -195,8 +238,10 @@ a real-time chat feature with WebSocket support, including testing and documenta
 - **🔄 Agent Communication** - Built-in protocols for inter-agent coordination
 - **✅ Quality Gates** - Automatic code review, security audit, and testing checkpoints
 - **🆕 Dynamic Agent Creation** - Can create new specialized agents if needed
-- **📊 Progress Tracking** - Status updates and completion reports
+- **📊 Progress Tracking** - Real-time status updates and completion reports via Progress Reporter
 - **🛡️ Error Handling** - Error coordinator manages failures and recovery
+- **⚡ Parallel Execution** - Run multiple agents concurrently for faster delivery
+- **🤖 AI Platform Integration** - Specialized agents for every major AI platform
 
 ## 🔧 Project Templates
 
@@ -219,8 +264,9 @@ Flow: Design → API → Mobile Dev → Testing → Security Review → Deploy
 ### AI/LLM Application
 ```
 Agents: llm-architect, ai-engineer, prompt-engineer,
-        backend-developer, frontend-developer, security-auditor
-Flow: Architecture → Model Integration → Prompt Design → UI → Security
+        bedrock-specialist OR openai-specialist, rag-architect,
+        frontend-developer, security-auditor
+Flow: Architecture → Model Selection → RAG Design → Integration → UI → Security
 ```
 
 ### Data Platform
@@ -228,6 +274,13 @@ Flow: Architecture → Model Integration → Prompt Design → UI → Security
 Agents: data-engineer, database-administrator, backend-developer,
         mlops-engineer, security-engineer, documentation-engineer
 Flow: Architecture → Data Pipeline → API Layer → ML Integration → Docs
+```
+
+### MCP Server
+```
+Agents: mcp-developer, api-designer, cli-developer,
+        typescript-pro, documentation-engineer
+Flow: Design → Tool Implementation → Resource Providers → Testing → Docs
 ```
 
 ## 📖 Technology Rules (240+)
@@ -259,4 +312,4 @@ Feel free to:
 
 ## 📄 License
 
-[CC0 1.0 Universal](LICENSE) - Public Domain
+[MIT License](LICENSE) - Copyright (c) 2024-2026 YaronN_fnx

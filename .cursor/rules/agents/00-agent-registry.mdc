@@ -16,11 +16,11 @@ This registry catalogs all specialized AI agents organized by department. Each a
 | 02 | Language Specialists | 25 | Programming language expertise |
 | 03 | Infrastructure | 15 | DevOps, cloud, and platform |
 | 04 | Quality & Security | 15 | Testing, security, and compliance |
-| 05 | Data & AI | 13 | Data engineering and ML/AI |
-| 06 | Developer Experience | 13 | Tooling and documentation |
+| 05 | Data & AI | 21 | Data engineering, ML/AI, and AI platforms |
+| 06 | Developer Experience | 14 | Tooling and documentation |
 | 07 | Specialized Domains | 13 | Industry-specific development |
 | 08 | Business & Product | 12 | Product and project management |
-| 09 | Meta-Orchestration | 10 | Agent coordination |
+| 09 | Meta-Orchestration | 15 | Agent coordination and monitoring |
 | 10 | Research & Analysis | 7 | Research and market analysis |
 
 ---
@@ -126,7 +126,7 @@ Ensures code quality, security, and compliance.
 
 ## 05 - Data & AI Department
 
-Specializes in data engineering, machine learning, and AI systems.
+Specializes in data engineering, machine learning, AI systems, and AI platform integration.
 
 | Agent File | Name | Focus |
 |------------|------|-------|
@@ -142,6 +142,14 @@ Specializes in data engineering, machine learning, and AI systems.
 | `agent-data-analyst.mdc` | Data Analyst | Data analysis |
 | `agent-postgres-pro.mdc` | PostgreSQL Pro | PostgreSQL |
 | `agent-machine-learning-engineer.mdc` | Machine Learning Engineer | ML systems |
+| `agent-bedrock-specialist.mdc` | **Bedrock Specialist** | AWS Bedrock, foundation models |
+| `agent-openai-specialist.mdc` | **OpenAI Specialist** | GPT, Assistants API |
+| `agent-anthropic-specialist.mdc` | **Anthropic Specialist** | Claude API, tool use |
+| `agent-azure-ai-specialist.mdc` | **Azure AI Specialist** | Azure OpenAI, Cognitive Services |
+| `agent-gemini-specialist.mdc` | **Gemini Specialist** | Google Gemini, Vertex AI |
+| `agent-local-llm-specialist.mdc` | **Local LLM Specialist** | Ollama, llama.cpp, vLLM |
+| `agent-rag-architect.mdc` | **RAG Architect** | RAG pipelines, vector databases |
+| `agent-mcp-developer.mdc` | **MCP Developer** | Model Context Protocol servers |
 
 ---
 
@@ -160,9 +168,10 @@ Focuses on tooling, documentation, and developer productivity.
 | `agent-dependency-manager.mdc` | Dependency Manager | Dependencies |
 | `agent-dx-optimizer.mdc` | DX Optimizer | Developer experience |
 | `agent-git-workflow-manager.mdc` | Git Workflow Manager | Git strategies |
-| `agent-mcp-developer.mdc` | MCP Developer | MCP servers |
 | `agent-powershell-module-architect.mdc` | PowerShell Module Architect | PS modules |
 | `agent-powershell-ui-architect.mdc` | PowerShell UI Architect | PS UI |
+| `agent-cursor-rules-expert.mdc` | **Cursor Rules Expert** | .cursorrules, workspace rules |
+| `agent-codebase-navigator.mdc` | **Codebase Navigator** | Codebase exploration |
 
 ---
 
@@ -209,7 +218,7 @@ Product management, project coordination, and business operations.
 
 ## 09 - Meta-Orchestration Department
 
-Coordinates agent workflows and system-level orchestration.
+Coordinates agent workflows, system-level orchestration, and real-time monitoring.
 
 | Agent File | Name | Focus |
 |------------|------|-------|
@@ -222,6 +231,11 @@ Coordinates agent workflows and system-level orchestration.
 | `agent-performance-monitor.mdc` | Performance Monitor | Monitoring |
 | `agent-knowledge-synthesizer.mdc` | Knowledge Synthesizer | Knowledge mgmt |
 | `agent-it-ops-orchestrator.mdc` | IT Ops Orchestrator | IT operations |
+| `agent-progress-reporter.mdc` | **Progress Reporter** | Runtime updates, status reports |
+| `agent-parallel-executor.mdc` | **Parallel Executor** | Concurrent task execution |
+| `agent-collaboration-manager.mdc` | **Collaboration Manager** | Multi-agent teamwork |
+| `agent-runtime-monitor.mdc` | **Runtime Monitor** | Real-time observability |
+| `agent-agent-supervisor.mdc` | **Agent Supervisor** | Agent quality control |
 
 ---
 
@@ -255,6 +269,11 @@ Research, market analysis, and trend identification.
 | Write documentation | `documentation-engineer`, `technical-writer` |
 | Build AI/ML system | `ai-engineer`, `ml-engineer`, `llm-architect` |
 | Automate workflows | `workflow-orchestrator`, `devops-engineer` |
+| **Integrate AI APIs** | `bedrock-specialist`, `openai-specialist`, `anthropic-specialist` |
+| **Build RAG system** | `rag-architect`, `ai-engineer`, `data-engineer` |
+| **Build MCP server** | `mcp-developer`, `api-designer`, `cli-developer` |
+| **Coordinate agents** | `multi-agent-coordinator`, `parallel-executor`, `collaboration-manager` |
+| **Track progress** | `progress-reporter`, `runtime-monitor`, `project-manager` |
 
 ### By Technology
 | Technology | Recommended Agents |
@@ -267,6 +286,36 @@ Research, market analysis, and trend identification.
 | PostgreSQL | `postgres-pro`, `database-optimizer` |
 | AWS | `cloud-architect`, `devops-engineer` |
 | Azure | `azure-infra-engineer`, `cloud-architect` |
+| **AWS Bedrock** | `bedrock-specialist`, `ai-engineer` |
+| **OpenAI** | `openai-specialist`, `llm-architect` |
+| **Claude/Anthropic** | `anthropic-specialist`, `prompt-engineer` |
+| **Azure OpenAI** | `azure-ai-specialist`, `cloud-architect` |
+| **Gemini** | `gemini-specialist`, `ai-engineer` |
+| **Local LLMs** | `local-llm-specialist`, `ai-engineer` |
+| **Vector DBs** | `rag-architect`, `database-optimizer` |
+
+---
+
+## Parallel Execution & Collaboration
+
+### Multi-Agent Workflows
+For complex tasks requiring multiple agents working together:
+
+1. **Use `multi-agent-coordinator`** to orchestrate parallel agent execution
+2. **Use `parallel-executor`** for concurrent task processing
+3. **Use `collaboration-manager`** for agent-to-agent communication
+4. **Use `progress-reporter`** for real-time status updates
+5. **Use `runtime-monitor`** for system observability
+
+### Collaboration Pattern Example
+```
+@multi-agent-coordinator Coordinate the following parallel tasks:
+  - @frontend-developer Build the UI components
+  - @backend-developer Build the API endpoints
+  - @bedrock-specialist Integrate AWS Bedrock for AI features
+  
+@progress-reporter Track and report progress every 5 minutes
+```
 
 ---
 
@@ -285,4 +334,9 @@ Example:
 To let the Department Manager coordinate:
 ```
 @department build [project description]
+```
+
+To enable parallel execution with progress reporting:
+```
+@parallel-executor with @progress-reporter [task description]
 ```
