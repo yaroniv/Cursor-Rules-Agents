@@ -123,7 +123,7 @@ New agents for coordinated multi-agent workflows:
 
 **Option A - Clone the repo:**
 ```bash
-git clone https://github.com/YaronN_fnx/Cursor-Rules-Agents.git
+git clone https://github.com/yaroniv/Cursor-Rules-Agents.git
 cd Cursor-Rules-Agents
 # Rules are ready to use in .cursor/rules/
 ```
@@ -312,4 +312,4 @@ Feel free to:
 
 ## 📄 License
 
-[MIT License](LICENSE) - Copyright (c) 2024-2026 YaronN_fnx
+[MIT License](LICENSE) - Copyright (c) 2024-2026 yaroniv
